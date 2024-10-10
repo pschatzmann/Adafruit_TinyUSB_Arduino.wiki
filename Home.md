@@ -9,8 +9,6 @@ platform = https://github.com/maxgerhardt/platform-raspberrypi.git
 board = pico
 framework = arduino
 board_build.core = earlephilhower
-; board_build.f_cpu = 133000000L
-; Adafruit TinyUSB
 build_flags = -DUSE_TINYUSB
 lib_deps=https://github.com/pschatzmann/Adafruit_TinyUSB_Arduino.git#Audio
 ```
