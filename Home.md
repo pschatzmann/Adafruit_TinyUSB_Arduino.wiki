@@ -49,3 +49,4 @@ void loop() {
 }
 ```
 
+[_Arduino RP2040 Installation Instructions_](https://github.com/pschatzmann/Adafruit_TinyUSB_Arduino/wiki/Arduino-RP2040-Installation-Instructions)
