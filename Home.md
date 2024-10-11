@@ -34,8 +34,6 @@ size_t readCB(uint8_t* data, size_t len, Adafruit_USBD_Audio& ref) {
 }
 
 void setup() {
-  Serial.begin(115200);
-
   // Start USB device as Audio Source
   usb.setReadCallback(readCB);
   usb.begin(44100, 2, 16);
