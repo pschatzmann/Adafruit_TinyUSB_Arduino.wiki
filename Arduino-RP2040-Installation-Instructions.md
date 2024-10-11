@@ -1,6 +1,6 @@
 TinyUSB is part of the core and must be replaced there.
 
-Delete the Adafruit_TinyUSB_Arduino folder in the packages/rp3040/4.0.3/libraries. Please note that ths is different than the regular libraries directoy into which you install libraries normally. 
+Delete the Adafruit_TinyUSB_Arduino folder in the packages/rp3040/4.0.3/libraries. Please note that ths is different than the regular libraries directoy into which you install your libraries normally. 
 
 In my linux this is e.g.
 
