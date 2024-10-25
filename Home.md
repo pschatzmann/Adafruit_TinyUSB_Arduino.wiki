@@ -3,18 +3,7 @@ This fork contains the implementation for the support of Audio.
 I recommend to test it with PlatformIO because the installation is quite simple.
 Here is the platformio.ini:
 
-## Rasperry Pico - RP2040 
-
-```
-[env:pico]
-platform = https://github.com/maxgerhardt/platform-raspberrypi.git
-board = pico
-framework = arduino
-board_build.core = earlephilhower
-build_flags = -DUSE_TINYUSB
-lib_deps=https://github.com/pschatzmann/Adafruit_TinyUSB_Arduino.git#Audio
-```
-
+- [Rasperry Pico - RP2040](https://github.com/pschatzmann/Adafruit_TinyUSB_Arduino/wiki/PlatformIO-%E2%80%90-Rasperry-Pico-%E2%80%90-RP2040) 
 
 
 
