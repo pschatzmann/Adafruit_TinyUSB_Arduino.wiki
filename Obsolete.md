@@ -1,3 +1,5 @@
+**Please note that the Audio Branch described in this document is obsolete and not maintained any more. Please use the USB Audio Functionality provided by the AudioTools library!**
+
 This fork contains the implementation for the support of Audio. 
 
 I recommend to test it with PlatformIO because the installation is quite simple.
