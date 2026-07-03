@@ -1,4 +1,4 @@
-This fork contains an __STM32 branch__ which provides the support for F3, F8 and H8 !
+This fork contains an __STM32 branch__ which provides the support for STM32-F3, STM32-F8 and STM32-H8 microcontrollers !
 
 You can install it to your Arduino/libraries directory with
 
